@@ -1,4 +1,4 @@
-# Caderno Temático: Controle de Finanças Pessoais na Ótica Cristã Reformada e Moderna
+# Caderno Temático: Controle de Finanças Pessoais na Ótica Cristã 
 
 ## 1. Contexto e Objetivos
 
